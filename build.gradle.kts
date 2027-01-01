@@ -12,7 +12,7 @@ dependencies {
         testImplementation("org.keycloak:$it:$keycloakVersion")
     }
     compileOnly("jakarta.ws.rs:jakarta.ws.rs-api:4.0.0")
-    compileOnly("com.fasterxml.jackson.core:jackson-databind:2.22.1")
+    compileOnly("com.fasterxml.jackson.core:jackson-databind:2.23.1")
     compileOnly("org.jboss.logging:jboss-logging:3.6.3.Final")
     compileOnly("org.apache.httpcomponents:httpclient:4.5.14")
     testImplementation(platform("org.junit:junit-bom:6.1.3"))
